@@ -29,10 +29,13 @@ We offer mini-implants if you require replacement for a lost jawbone but don't h
 **Our clinic location:**
 
 Dentist Paramus
+
 122 E Ridgewood Ave, Paramus, NJ, USA
 
 Email: _**[info@dentistparamusnj.com](mailto:info@dentistparamusnj.com)**_
+
 Phone: (201) 345-3898
 
 Monday-Friday 9:00 am - 8:00 pm
+
 Saturday 9:00 am - 5:00 pm.
